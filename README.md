@@ -47,7 +47,7 @@ Some of the anime and manga that have been part of my journey:
 - Black Clover
 - One Punch Man
 - Dr. Stone
-- 
+ 
 ## 🛠️ Built With
 
 - HTML5
@@ -78,12 +78,12 @@ Anime-info/
 
 That's it!
 
-## 🔗 Connect With Me
-
-- **GitHub:** [@he-manxcodes22](https://github.com/he-manxcodes22)
 - **Website:** [Anime Beats Friction](https://he-manxcodes22.github.io/Anime-info/)
+
+
+## AI DISCLOSURE
+I used AI for the CSS part, but most of the work was handled by me
 
 ---
 
-*Made with ❤️, HTML, CSS, and a little too much anime obsession.*
 
